@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja-JP\n"
+
+msgid "Flexible Rim Light"
+msgstr "フレキシブルリムライト"
+
+msgid "Strength"
+msgstr "強度"
+
+msgid "Power"
+msgstr "リムライトの細さ (Power)"
+
+msgid "Range"
+msgstr "範囲"
+
+msgid "Blur"
+msgstr "ぼかし"
+
+msgid "Up Bias"
+msgstr "上バイアス"
+
+msgid "Down Bias"
+msgstr "下バイアス"
+
+msgid "Left/Right Bias"
+msgstr "左右バイアス"
+
+msgid "Main Color Influence"
+msgstr "メインカラー強度 (乗算)"
+
+msgid "Shadow Influence"
+msgstr "影による減衰"
