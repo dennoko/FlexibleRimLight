@@ -1,17 +1,17 @@
 {
-    if ( _Enable )
+    if ( _Enable__N__ )
     {
-        half rRange = _RimRange ;
-        half rBlur = _RimBlur ;
-        half rPower = _RimPower ;
-        half bUp = _BiasUp ;
-        half bDown = _BiasDown ;
-        half bLR = _BiasLeftRight ;
-        half sInfluence = _ShadowInfluence ;
-        half mInfluence = _MainColorInfluence ;
-        half3 col = _Color.rgb ;
-        half strength = _Strength ;
-        uint mChan = _MaskChannel ;
+        half rRange = _RimRange__N__ ;
+        half rBlur = _RimBlur__N__ ;
+        half rPower = _RimPower__N__ ;
+        half bUp = _BiasUp__N__ ;
+        half bDown = _BiasDown__N__ ;
+        half bLR = _BiasLeftRight__N__ ;
+        half sInfluence = _ShadowInfluence__N__ ;
+        half mInfluence = _MainColorInfluence__N__ ;
+        half3 col = _Color__N__.rgb ;
+        half strength = _Strength__N__ ;
+        uint mChan = _MaskChannel__N__ ;
 
         // 1. dot(N, V)の計算
         half ndotv = saturate(dot(sd.N, vertex.V));

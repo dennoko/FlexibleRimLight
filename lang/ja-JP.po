@@ -8,6 +8,21 @@ msgstr ""
 msgid "Flexible Rim Light"
 msgstr "フレキシブルリムライト"
 
+msgid "Rim Light 0"
+msgstr "リムライト 0"
+
+msgid "Rim Light 1"
+msgstr "リムライト 1"
+
+msgid "Rim Light 2"
+msgstr "リムライト 2"
+
+msgid "Rim Light 3"
+msgstr "リムライト 3"
+
+msgid "Enable"
+msgstr "有効化"
+
 msgid "Strength"
 msgstr "強度"
 
